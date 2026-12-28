@@ -1,0 +1,11 @@
+{
+  "statuses": {
+    "payment-pending": [],
+    "payment-approved": ["Open", "Confirmed"],
+    "handling": ["Confirmed"],
+    "invoiced": ["Invoiced"],
+    "canceled": ["Cancelled", null]
+  },
+  "graceMinutes": 30,
+  "tolerance": 1
+}

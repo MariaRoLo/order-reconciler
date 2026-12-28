@@ -1,0 +1,8 @@
+order_id,status,total,currency
+1001,Invoiced,189900.00,COP
+1002,Confirmed,45900.40,COP
+1005,Invoiced,225800.00,COP
+1006,Invoiced,45900.00,COP
+1008,Invoiced,105800.00,COP
+1008,Invoiced,105800.00,COP
+1009,Confirmed,59900.00,COP
